@@ -5,7 +5,7 @@ PL/SLQ
 1 - [Oracle SQL](https://online.mastertraining.com.br/)<br>
 
 Andamento: Oracle SQL<br>
-Capitulo 06 / Aula - 03 - OK
+Capitulo 07 / Aula - 01 - ...
 
 Nome do banco: cursosql <br>
 SID: cursosql<br>
