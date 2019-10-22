@@ -6,7 +6,7 @@ PL/SLQ
 
 Andamento: Oracle SQL<br>
 
-Capitulo 10 / Aula - 02 : 10:00 
+Capitulo 10 / Aula - 02 : 15:00 
 
 Nome do banco: cursosql <br>
 SID: cursosql<br>
