@@ -6,7 +6,7 @@ PL/SLQ
 
 Andamento: Oracle SQL<br>
 
-Capitulo 12 / Aula 01 - ...
+Capitulo 12 / Aula 01 - OK
 
 Nome do banco: cursosql <br>
 SID: cursosql<br>
