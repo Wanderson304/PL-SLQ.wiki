@@ -2,17 +2,15 @@ PL/SLQ
 
 **Cursos iniciais**<br>
 
-1 - [Oracle SQL](https://online.mastertraining.com.br/)<br>
+1 - [Oracle SQL](https://online.mastertraining.com.br/) - OK<br>
 
-Andamento: Oracle SQL<br>
+2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
 
-Capitulo 12 / - OK
+Andamento: Capitulo 13 / Aula 1 - OK    <br>
 
 Nome do banco: cursosql <br>
 SID: cursosql<br>
 Senha: 123
-
-2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
 
 3 - [Oracle PL/SQL Avançado](https://online.mastertraining.com.br/)<br>
 
