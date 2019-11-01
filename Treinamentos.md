@@ -6,7 +6,7 @@ PL/SLQ
 
 2 - [Oracle PL/SQL](https://online.mastertraining.com.br/)<br>
 
-Andamento: Capitulo 14 / Aula 2 - OK <br>
+Andamento: Capitulo 15 / Aula 1 - 5:00 <br>
 
 Nome do banco: cursosql <br>
 SID: cursosql<br>
